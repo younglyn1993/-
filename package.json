@@ -1,0 +1,16 @@
+{
+  "name": "ync-lms-downloader",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automation helpers for Yeungnam University College LMS",
+  "type": "module",
+  "scripts": {
+    "login": "node scripts/login.js",
+    "filter-attendance": "node scripts/filter-attendance.js",
+    "format-attendance": "powershell -ExecutionPolicy Bypass -File .\\scripts\\format-attendance.ps1",
+    "process-attendance": "powershell -ExecutionPolicy Bypass -File .\\scripts\\process-attendance.ps1"
+  },
+  "dependencies": {
+    "playwright": "^1.59.1"
+  }
+}
